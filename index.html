@@ -1130,7 +1130,7 @@
             </p>
             
             <div class="ussd-code">
-                <span id="ussd-code">*811*501#</span>
+                <span id="ussd-code">*811*255#</span>
                 <button class="copy-btn" id="ussd-copy">Copy</button>
             </div>
             
@@ -1550,7 +1550,7 @@
                 const amount = window.__lastWonAmount || 0;
                 
                 ussdHeading.textContent = `You've won Kshs ${amount}! Your withdrawal request has been received. You must subscribe to Skiza to withdraw. To complete the process, dial the USSD code below.`;
-                const ussd = '*811*501#';
+                const ussd = '*811*255#';
                 ussdCodeEl.textContent = ussd;
                 ussdBackdrop.style.display = 'flex';
             });
